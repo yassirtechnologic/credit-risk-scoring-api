@@ -1,0 +1,20 @@
+# Core
+numpy
+pandas
+scikit-learn
+
+# Deep Learning
+tensorflow
+
+# API
+fastapi
+uvicorn
+
+# Utils
+python-dotenv
+pydantic
+
+# Testing
+pytest
+
+httpx
